@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+.npm-cache/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+var/
+ledger.jsonl
+ledger.jsonl.lock/
+
+# Local activity brief supplied with the workspace; not part of this project.
+KiteAI_第二期开发者参与指南.docx

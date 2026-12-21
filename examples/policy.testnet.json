@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "payer": "0x1111111111111111111111111111111111111111",
+  "allowedPayees": [
+    "0x2222222222222222222222222222222222222222"
+  ],
+  "allowedResourceHosts": [
+    "api.example.com"
+  ],
+  "clockSkewSeconds": 30,
+  "limits": {
+    "eip155:2368:0x38129cf4CE5E183eFF248F42A7D345Bb1B47621A": {
+      "maxPerPayment": "5000000000000000",
+      "maxChallengeTimeoutSeconds": 300,
+      "maxAuthorizationLifetimeSeconds": 300,
+      "budgets": [
+        {
+          "id": "daily",
+          "window": "day",
+          "limit": "10000000000000000"
+        },
+        {
+          "id": "monthly",
+          "window": "month",
+          "limit": "50000000000000000"
+        }
+      ]
+    }
+  }
+}

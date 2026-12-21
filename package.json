@@ -1,0 +1,73 @@
+{
+  "name": "kite-x402-guard",
+  "version": "0.1.0",
+  "description": "Payer-side preflight, policy firewall, and durable spend ledger for x402 v2 payments on Kite.",
+  "type": "module",
+  "license": "MIT",
+  "author": "AR (https://github.com/artistlogic)",
+  "homepage": "https://github.com/artistlogic/kite-x402-guard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artistlogic/kite-x402-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/artistlogic/kite-x402-guard/issues"
+  },
+  "keywords": [
+    "kite",
+    "kiteai",
+    "x402",
+    "agent",
+    "payments",
+    "eip-3009",
+    "eip-712",
+    "spending-control",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "kite-x402-guard": "dist/cli.js",
+    "x402-guard": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "docs",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "guard": "tsx src/cli.ts",
+    "demo": "tsx examples/demo.ts",
+    "smoke:testnet": "tsx examples/smoke-testnet.ts",
+    "prepack": "npm run build",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "ethers": "6.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}
