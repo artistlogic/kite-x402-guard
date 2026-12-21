@@ -58,7 +58,7 @@ Kite x402 Guard 是买方 Agent 本地的 x402 v2 预检策略防火墙和持久
 - GitHub Actions CI（Node 22/24）；
 - MIT License。
 
-初始版本直接提交到本人新建仓库的 `main` 分支；后续功能使用任务分支和 PR。初始提交的完整哈希可在仓库主页的 Commit 历史中查看。
+初始版本直接提交到本人新建仓库的 `main` 分支；完整提交哈希可在仓库主页的 Commit 历史中查看。
 
 ## 5. 复现和验证结果
 
@@ -113,13 +113,3 @@ repadd KiteAI https://github.com/artistlogic/kite-x402-guard
 - 工具不签名、不发送付款，也不保证卖方服务质量。
 
 完整限制见 [README 的安全模型](../README.md#安全模型与已知限制) 与 [SECURITY.md](../SECURITY.md)。
-
-## 9. 后续维护
-
-- 在测试网完成一笔真实小额结算核验；
-- 按反馈补齐 ERC-1271/EIP-6492、Permit2 或共享存储；
-- 通过任务分支和 PR 提交变更，保留测试和 CHANGELOG；
-- 关注 Open Dev Data 登记/归因结果；
-- 任务一另行持续向指定仓库提交 PR。
-
-本项目不会用空提交、重复内容、自动修改时间戳或借用他人账号来凑活跃天数。

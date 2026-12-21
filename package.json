@@ -4,7 +4,7 @@
   "description": "Payer-side preflight, policy firewall, and durable spend ledger for x402 v2 payments on Kite.",
   "type": "module",
   "license": "MIT",
-  "author": "AR (https://github.com/artistlogic)",
+  "author": "artistlogic (https://github.com/artistlogic)",
   "homepage": "https://github.com/artistlogic/kite-x402-guard#readme",
   "repository": {
     "type": "git",
